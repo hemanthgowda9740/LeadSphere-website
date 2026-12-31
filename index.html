@@ -39,12 +39,28 @@
     text-decoration: none;
     margin-left: 22px;
     font-size: 14px;
+    position: relative;
+    display: inline-block;
     transition: color 0.3s ease, transform 0.3s ease;
 }
 
 nav a:hover {
     color: #e5bd72;
     transform: translateY(-2px);
+}
+        nav a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -5px;
+    left: 0;
+    background-color: #e5bd72;
+    transition: width 0.3s ease;
+}
+
+nav a:hover::after {
+    width: 100%;
 }
         .hero {
             min-height: 75vh;
