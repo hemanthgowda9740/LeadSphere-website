@@ -34,16 +34,18 @@
             font-size: 25px;
             font-weight: bold;
         }
-
         nav a {
-            color: #ffffff;
-            text-decoration: none;
-            margin-left: 22px;
-            font-size: 14px;
-        }
-            nav a:hover {
-                color: #e5bd72;
-            }
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 14px;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+nav a:hover {
+    color: #e5bd72;
+    transform: translateY(-2px);
+}
         .hero {
             min-height: 75vh;
             display: flex;
